@@ -2,7 +2,7 @@
 
 ### Problema01 (for)
 Genere una solución en lenguaje java que dé como salida lo siguiente.
-
+Nombres de los inntegrantes: Cristian Abad y Darla Armijos
 
 ```
 30-60-90-120
