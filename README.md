@@ -1,9 +1,10 @@
 # taller08-2bim
 
+## Integrantes: Cristian Abad y Darla Armijos
+
 ### Problema01 (for)
 Genere una solución en lenguaje java que dé como salida lo siguiente.
-Nombres de los inntegrantes: Cristian Abad y Darla Armijos
-
+Nombres de los 
 ```
 30-60-90-120
 29-58-87-116
