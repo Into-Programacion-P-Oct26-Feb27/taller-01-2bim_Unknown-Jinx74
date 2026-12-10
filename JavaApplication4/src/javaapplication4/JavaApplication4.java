@@ -6,12 +6,12 @@ package javaapplication4;
 
 /**
  *
-- @author VEL-USER
+ * - @author VEL-USER
  */
 public class JavaApplication4 {
 
     /**
-- @param args the command line arguments
+     * - @param args the command line arguments
      */
     public static void main(String[] args) {
         // TODO code application logic here
@@ -22,8 +22,8 @@ public class JavaApplication4 {
         int d = 0;
         for (int i = 30; i >= 10; i--) {
             int suma = 0;
-            
-            for (int contador = 1; contador<=4; contador++) {
+
+            for (int contador = 1; contador <= 4; contador++) {
                 suma = contador * i;
                 if (contador < 4) {
                     cadena = String.format("%s%d-", cadena, suma);
@@ -45,5 +45,5 @@ public class JavaApplication4 {
         cadena = String.format("%sTotales = %d-%d-%d-%d\n", cadena, a, b, c, d);
         System.out.printf("%s", cadena);
     }
-    
+
 }
